@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Produk kantin">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <g fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".55">
+    <path d="M130 190h140a10 10 0 0 0 10-11l-12-95a16 16 0 0 0-16-14H148a16 16 0 0 0-16 14l-12 95a10 10 0 0 0 10 11Z"/>
+    <path d="M120 165h160"/>
+    <circle cx="200" cy="100" r="28"/>
+  </g>
+  <text x="200" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#047857" opacity=".75">KantinKampus</text>
+</svg>
